@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RG-TRAP</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: black;
+  color: white;
+  overflow-x: hidden;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  background: url('https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1800&q=80') center/cover no-repeat;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.65);
+  top: 0;
+  left: 0;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+h1 {
+  font-size: 70px;
+  letter-spacing: 6px;
+}
+
+.small {
+  font-size: 14px;
+  opacity: 0.7;
+  margin-top: 5px;
+}
+
+.subtitle {
+  margin-top: 10px;
+  font-size: 18px;
+  opacity: 0.9;
+}
+
+button {
+  margin-top: 25px;
+  padding: 12px 28px;
+  border: none;
+  cursor: pointer;
+  background: white;
+  color: black;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: gold;
+}
+
+/* SEZIONI */
+.section {
+  padding: 70px 20px;
+  text-align: center;
+}
+
+.grid {
+  margin-top: 30px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 15px;
+}
+
+.card {
+  background: #111;
+  padding: 25px;
+  border-radius: 12px;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.card:hover {
+  background: #1a1a1a;
+  transform: scale(1.05);
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-content">
+    <h1>RG-TRAP</h1>
+    <div class="small">streetwear</div>
+    <div class="subtitle">Streetwear & Luxury Resale</div>
+
+    <button onclick="document.getElementById('shop').scrollIntoView({behavior:'smooth'})">
+      Enter Collection
+    </button>
+  </div>
+</div>
+
+<!-- CATEGORIES -->
+<div class="section" id="shop">
+  <h2>Collections</h2>
+
+  <div class="grid">
+    <div class="card">Sneakers</div>
+    <div class="card">Hoodies</div>
+    <div class="card">T-Shirts</div>
+    <div class="card">Jackets</div>
+    <div class="card">Bags</div>
+    <div class="card">Belts</div>
+    <div class="card">Headwear</div>
+    <div class="card">Electronics</div>
+  </div>
+</div>
+
+</body>
+</html>
